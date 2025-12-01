@@ -7,7 +7,7 @@
 
 <div align="center">
 I’m a <b>Full-Stack Developer & Creative Technologist</b> based in Switzerland.  
-I combine <b>10+ years of global design leadership</b> with software engineering at
+I combine <b>5+ years of global design leadership</b> with software engineering at
 <a href="https://42lausanne.ch"><b>42 Lausanne</b></a>, continuing full-stack training with an <b>AI specialization</b>.
 </div>
 
