@@ -1,14 +1,9 @@
-<!-- Top Banner -->
-<div align="center">
-  <img src="image.png" alt="Eva — AI & UX" width="150"><br><br>
-</div>
-
 <h1 align="center"><i><font color="#1abc9c">Hi, I’m Eva Anna</font></i></h1>
 
 <div align="center">
-I’m a <b>Full-Stack Developer & Creative Technologist</b> based in Switzerland.  
-I combine <b>5+ years of global design leadership</b> with software engineering at
-<a href="https://42lausanne.ch"><b>42 Lausanne</b></a>, continuing full-stack training with an <b>AI specialization</b>.
+I’m a <b>Brand & Marketing Lead who also codes</b>, based in Basel, Switzerland.
+I combine <b>10 years in brand and campaign design</b> (adidas, Unilever, TeamNL) with software engineering at
+<a href="https://42lausanne.ch"><b>42 Lausanne</b></a>, so I can design a brand system and also build it: <b>Design × Engineering × Story</b>.
 </div>
 
 <br>
@@ -22,8 +17,9 @@ I combine <b>5+ years of global design leadership</b> with software engineering 
 
 <div align="center">
 
-- 🚀 Building full-stack digital experiences with <b>Next.js + GSAP</b> — crafted with <b>UX, UI, and branding psychology</b> to be result-driven  
-- 🤖 Exploring <b>AI-enhanced user experiences</b> with <b>PyTorch</b> & real-time architectures  
+- 🚀 Leading <b>brand, design and marketing</b> at <b>Scholé AI</b>, an agentic learning platform
+- 🤖 Starting a project to <b>measure brand consistency in AI-generated content</b>, including training my own model
+- 🏂 Designing and building a <b>website for a snowboard coach</b>
 
 </div>
 
@@ -98,7 +94,7 @@ I combine <b>5+ years of global design leadership</b> with software engineering 
 <div align="center">
 
 Polish — Native </br> English — C2 (primary working language) </br> German — B2 (improving) </br> 
-Dutch — B1 (conversational) </br> French — A2 (learning)
+Dutch — A2 (basic) </br> French — A1 (beginner)
 
 </div>
 
