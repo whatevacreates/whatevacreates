@@ -61,7 +61,7 @@ I combine <b>10 years in brand and campaign design</b> (adidas, Unilever, TeamNL
 
 <div align="center">
 
-- 🎓 <b>42 Lausanne (2023– )</b> — Full-stack development & AI specialization  
+- 🎓 <b>42 Lausanne (2023–2026)</b> — Full-stack development & AI specialization  
 - 🎓 <b>2× M.A. in Design</b> — Graphic Moving Image (University of the Arts UAL London) & Industrial Design & Visual Communication (Academy of Fine Arts & Design Wrocław)  
 - 💼 <b>10 years in the design industry</b>: Art Director / Senior Designer at TBWA, DDB and OLIVER, on adidas, TeamNL, Mercedes-Benz and Unilever (Magnum, Knorr)
 
